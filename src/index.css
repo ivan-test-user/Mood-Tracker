@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@theme {
+  --color-dark-bg: #0B1120;
+  --color-dark-card: #151E32;
+  --color-dark-input: #151E32;
+  --color-accent-green: #10B981;
+  --color-mood-sad: rgba(239, 68, 68, 0.15);
+  --color-mood-neutral: rgba(156, 163, 175, 0.15);
+  --color-mood-happy: rgba(34, 197, 94, 0.15);
+  
+  --radius-button: 28px;
+  --radius-card: 32px;
+  --radius-input: 24px;
+}
+
+@layer base {
+  body {
+    @apply bg-dark-bg text-white antialiased;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+/* Global scrollbar hiding for touch-centric navigation */
+::-webkit-scrollbar {
+  display: none;
+}
+* {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+}
+
+.neon-glow {
+  box-shadow: 0 0 20px rgba(16, 185, 129, 0.25);
+}
+
+.mood-entry-sad {
+  background-color: var(--color-mood-sad);
+}
+
+.mood-entry-neutral {
+  background-color: var(--color-mood-neutral);
+}
+
+.mood-entry-happy {
+  background-color: var(--color-mood-happy);
+}
